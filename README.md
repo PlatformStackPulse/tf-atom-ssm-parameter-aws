@@ -79,7 +79,7 @@ See [TEMPLATE_GUIDE.md](TEMPLATE_GUIDE.md) for detailed instructions.
 
 ```hcl
 module "ssm_parameter" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-ssm-parameter-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-ssm-parameter-aws.git?ref=v1.1.0"
 
   # tf-label context — drive naming and tags
   namespace = "eg"
@@ -97,7 +97,7 @@ To conditionally disable the module (e.g. from a composition layer) set `enabled
 
 ```hcl
 module "ssm_parameter" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-ssm-parameter-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-ssm-parameter-aws.git?ref=v1.1.0"
 
   enabled   = false
   namespace = "eg"
